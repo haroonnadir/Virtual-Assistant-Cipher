@@ -98,12 +98,12 @@ function takeCommand(message) {
 
     else if (message.includes("haroon github")) {
         speak("Opening Haroon's GitHub profile.");
-        window.open("https://github.com/YOUR_GITHUB_USERNAME", "_blank");
+        window.open("https://github.com/haroonnadir", "_blank");
     }
 
     else if (message.includes("haroon linkedin")) {
         speak("Opening Haroon's LinkedIn profile.");
-        window.open("YOUR_LINKEDIN_URL", "_blank");
+        window.open("https://www.linkedin.com/in/haroonnadir034/", "_blank");
     }
 
     // Identity
@@ -111,7 +111,7 @@ function takeCommand(message) {
         message.includes("who are you") ||
         message.includes("tell me about yourself")
     ) {
-        speak("I am Cypher, your virtual assistant built using HTML, CSS and JavaScript.");
+        speak("I am Cypher, your virtual assistant made By Haroon Nadir.");
     }
 
     // Time
